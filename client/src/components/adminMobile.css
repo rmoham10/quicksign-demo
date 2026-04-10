@@ -1,0 +1,7 @@
+/* Applied globally via index.html or via a separate style injection */
+@media (max-width: 768px) {
+  /* Show mobile top bar on small screens for AdminDashboard */
+  div[style*="mobileBar"] {
+    display: flex !important;
+  }
+}
